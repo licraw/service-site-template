@@ -7,10 +7,10 @@ type ServiceIntroProps = {
 
 export default function ServiceIntro({ heading, children }: ServiceIntroProps) {
   return (
-    <section className="py-12 px-6 lg:py-16 lg:px-8 bg-gray-50">
+    <section className="py-12 px-6 lg:py-16 lg:px-8 bg-theme-surface-muted">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-2xl lg:text-3xl font-bold text-gray-900">{heading}</h2>
-        <div className="mt-4 text-gray-700 text-base lg:text-lg leading-relaxed">
+        <h2 className="text-2xl lg:text-3xl font-bold text-theme-heading">{heading}</h2>
+        <div className="mt-4 text-theme-text-muted text-base lg:text-lg leading-relaxed">
           {children}
         </div>
       </div>

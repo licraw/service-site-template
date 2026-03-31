@@ -132,7 +132,7 @@ const ToggleSlider = styled.div<{ activeindex: number }>`
   left: ${({ activeindex }) => (activeindex === 0 ? "4px" : "50%")};
   width: calc(50% - 4px);
   height: 80%;
-  background: #2d6a4f;
+  background: var(--color-primary);
   border-radius: 20px;
   transition: all 0.3s ease;
   z-index: 1;

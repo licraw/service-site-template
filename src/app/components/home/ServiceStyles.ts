@@ -6,13 +6,13 @@ export const SectionHeaderWrapper = styled.div`
   gap: 40px;
   align-self: stretch;
   .sectionNumber {
-    color: #167f3f;
+    color: var(--color-primary);
   }
   hr {
     flex-grow: 1;
     height: 1px;
     border: none;
-    background-color: lightgray;
+    background-color: var(--color-border-strong);
   }
 `;
 

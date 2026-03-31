@@ -35,7 +35,7 @@ const Services = () => {
   }
 
   return (
-    <Section bgcolor="#E8F2EC">
+    <Section bgcolor="var(--color-primary-soft)">
       <SectionHeaderWrapper>
         <SectionHeader>
           <span className="sectionNumber">03/ </span>Our Services

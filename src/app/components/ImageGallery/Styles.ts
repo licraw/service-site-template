@@ -353,7 +353,7 @@ export const LeftScrollButtonWrapper = styled.div`
     cursor: pointer;
   }
   &:hover {
-    background-color: #e8f2ec;
+    background-color: var(--color-primary-soft);
     border-radius: 50%;
   }
   @media screen and (min-width: 992px) {
@@ -380,7 +380,7 @@ export const RightScrollButtonWrapper = styled.div`
     cursor: pointer;
   }
   &:hover {
-    background-color: #e8f2ec;
+    background-color: var(--color-primary-soft);
     border-radius: 50%;
   }
   @media screen and (min-width: 992px) {
@@ -399,7 +399,7 @@ export const ArrowScrollButton = styled.button`
   border: none;
   padding: 0;
   &:hover {
-    background-color: #e8f2ec;
+    background-color: var(--color-primary-soft);
     border-radius: 50%;
   }
 `;

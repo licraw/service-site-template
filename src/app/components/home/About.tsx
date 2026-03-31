@@ -11,13 +11,13 @@ export const SectionHeaderWrapper = styled.div`
   gap: 40px;
   align-self: stretch;
   .sectionNumber {
-    color: #167f3f;
+    color: var(--color-primary);
   }
   hr {
     flex-grow: 1;
     height: 1px;
     border: none;
-    background-color: lightgray;
+    background-color: var(--color-border-strong);
   }
 `;
 
@@ -107,7 +107,7 @@ const StatsContainer = styled.div`
 `;
 
 const StatCard = styled.div`
-  background: #e8f2ec;
+  background: var(--color-primary-soft);
   border-radius: 12px;
   padding: 24px;
   text-align: center;
@@ -116,7 +116,7 @@ const StatCard = styled.div`
   h4 {
     font-size: 32px;
     font-weight: 700;
-    color: #167f3f;
+    color: var(--color-primary);
     margin: 0;
   }
 

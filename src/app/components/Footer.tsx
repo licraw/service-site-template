@@ -55,14 +55,14 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#0D120D] text-white py-10">
+    <footer className="bg-theme-footer-bg text-white py-10">
       <div className="mx-auto px-6 lg:px-20">
         {/* Top: Newsletter Signup */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between border-b border-gray-700 pb-6 mb-6 gap-6">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between border-b border-theme-footer-border pb-6 mb-6 gap-6">
           {/* Left side: Text */}
           <div className="lg:w-1/2">
             <h3 className="text-xl font-semibold">Stay in the loop</h3>
-            <p className="text-gray-400 text-sm mt-2">
+            <p className="text-theme-footer-text-muted text-sm mt-2">
               Use this area for email updates, promotions, or seasonal service reminders.
               <br />
               The copy is now generic and ready to customize.
@@ -78,21 +78,21 @@ export default function Footer() {
               type="email"
               value={email}
               placeholder="Email address"
-              className="p-2 w-full sm:w-auto flex-grow rounded-lg bg-gray-800 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-green-500"
+              className="p-2 w-full sm:w-auto flex-grow rounded-lg bg-theme-footer-surface text-white border border-theme-footer-border focus:outline-none focus:ring-2 focus:ring-theme-primary"
             />
             <button
               type="submit"
-              className="bg-green-600 hover:bg-green-700 px-4 py-2 rounded-lg"
+              className="theme-primary-button px-4 py-2 rounded-lg"
             >
               Submit
             </button>
-            {status && <p className="text-sm text-gray-400">{status}</p>}
+            {status && <p className="text-sm text-theme-footer-text-muted">{status}</p>}
           </form>
         </div>
 
-        <div className="border-b border-gray-700 pb-6 mb-6">
+        <div className="border-b border-theme-footer-border pb-6 mb-6">
           <h3 className="text-xl font-semibold">{siteConfig.siteName}</h3>
-          <p className="text-gray-400 mt-2 text-sm leading-relaxed">
+          <p className="text-theme-footer-text-muted mt-2 text-sm leading-relaxed">
             Replace this paragraph with your company overview, licensing details,
             service standards, and warranty language.
           </p>
@@ -101,7 +101,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
           <div>
             <h4 className="font-semibold">Services</h4>
-            <ul className="mt-2 space-y-1 text-gray-400">
+            <ul className="mt-2 space-y-1 text-theme-footer-text-muted">
               <li>
                 <Link href="/painting/interior" className="hover:text-white">
                   Interior Painting
@@ -116,7 +116,7 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="font-semibold">Company</h4>
-            <ul className="mt-2 space-y-1 text-gray-400">
+            <ul className="mt-2 space-y-1 text-theme-footer-text-muted">
               <li>
                 <Link href="/about" className="hover:text-white">
                   About
@@ -131,7 +131,7 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="font-semibold">Contact Us</h4>
-            <p className="text-gray-400 mt-2 leading-relaxed">
+            <p className="text-theme-footer-text-muted mt-2 leading-relaxed">
               <a href={`tel:${siteConfig.phoneHref}`} className="hover:text-white">
                 {siteConfig.phone}
               </a>
@@ -145,7 +145,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="text-center text-gray-500 text-xs mt-10">
+        <div className="text-center text-theme-footer-text-muted text-xs mt-10">
           © 2026 {siteConfig.siteName}. All rights reserved.
         </div>
       </div>

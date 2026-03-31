@@ -13,7 +13,7 @@ export default function AboutPage() {
   return (
     <>
       <About />
-      <ReviewsWidget className="bg-gray-50" />
+      <ReviewsWidget className="theme-section-muted" />
     </>
   );
 }
