@@ -8,7 +8,7 @@ type HeaderProps = {
 
 export default function Header({ children }: HeaderProps) {
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
+    <header className="sticky top-0 z-50 bg-theme-surface shadow-sm">
       {children}
     </header>
   );

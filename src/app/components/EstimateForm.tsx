@@ -155,12 +155,12 @@ Promo Code: ${formData.promoCode || "None"}`;
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-6 bg-white p-10 rounded-lg shadow-2xl max-w-4xl mx-auto border border-gray-200 my-12"
+      className="theme-form-shell max-w-4xl mx-auto my-12"
     >
-      <h2 className="text-4xl font-bold text-center text-green-900">
+      <h2 className="theme-form-heading">
         {siteConfig.estimate.heading}
       </h2>
-      <p className="text-center text-gray-700 mb-6">
+      <p className="theme-form-description">
         {siteConfig.estimate.description}
       </p>
 
@@ -172,7 +172,7 @@ Promo Code: ${formData.promoCode || "None"}`;
           value={formData.name}
           onChange={handleChange}
           required
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
         />
         <input
           type="email"
@@ -181,7 +181,7 @@ Promo Code: ${formData.promoCode || "None"}`;
           value={formData.email}
           onChange={handleChange}
           required
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
         />
       </div>
 
@@ -192,7 +192,7 @@ Promo Code: ${formData.promoCode || "None"}`;
         value={formData.phone}
         onChange={handleChange}
         required
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+        className="theme-form-input"
       />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -203,7 +203,7 @@ Promo Code: ${formData.promoCode || "None"}`;
           value={formData.address}
           onChange={handleChange}
           required
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
         />
         <input
           type="text"
@@ -212,7 +212,7 @@ Promo Code: ${formData.promoCode || "None"}`;
           value={formData.zipCode}
           onChange={handleChange}
           required
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
         />
       </div>
 
@@ -223,11 +223,11 @@ Promo Code: ${formData.promoCode || "None"}`;
         onChange={handleChange}
         rows={4}
         required
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+        className="theme-form-input"
       />
 
       <div>
-        <label className="block text-gray-700">Upload up to 4 Photos (Optional)</label>
+        <label className="theme-form-label">Upload up to 4 Photos (Optional)</label>
         <input
           key={fileInputKey}
           type="file"
@@ -235,7 +235,7 @@ Promo Code: ${formData.promoCode || "None"}`;
           accept="image/*"
           multiple
           onChange={handleChange}
-          className="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-700"
+          className="theme-form-file-input"
         />
       </div>
 
@@ -245,12 +245,12 @@ Promo Code: ${formData.promoCode || "None"}`;
         placeholder="Enter Promo Code"
         value={formData.promoCode}
         onChange={handleChange}
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+        className="theme-form-input"
       />
 
       {!isInstagramAttribution && (
         <div className="flex flex-col">
-          <label htmlFor="howDidYouFindUs" className="text-gray-700 mb-2">
+          <label htmlFor="howDidYouFindUs" className="theme-form-label">
             How did you find us?
           </label>
           <select
@@ -258,7 +258,7 @@ Promo Code: ${formData.promoCode || "None"}`;
             name="howDidYouFindUs"
             value={formData.howDidYouFindUs}
             onChange={handleChange}
-            className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+            className="theme-form-input"
             required
           >
             <option value="" disabled>Select an option</option>
@@ -273,12 +273,12 @@ Promo Code: ${formData.promoCode || "None"}`;
 
       <button
         type="submit"
-        className="w-full bg-green-700 text-white font-bold py-4 rounded-lg hover:bg-green-800 transition-all"
+        className="theme-primary-button w-full rounded-lg py-4 font-bold transition-all"
       >
         Request Estimate
       </button>
 
-      <p className="text-center text-gray-700 mt-4">{status}</p>
+      <p className="theme-form-status">{status}</p>
     </form>
   );
 }

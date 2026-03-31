@@ -22,8 +22,8 @@ export default function InteriorPaintingPage() {
     <>
       <div>
         <div className="p-8 pl-6 lg:pl-20 lg:pr-20">
-          <div className="flex items-center space-x-3 bg-gray-100 py-2 px-4 rounded-full max-w-fit mb-4">
-            <div className="flex items-center justify-center w-8 h-6 bg-white rounded-full">
+          <div className="theme-page-badge">
+            <div className="theme-page-badge-icon">
               <Image
                 src="/gallery/leaf.svg"
                 alt={`${siteConfig.siteName} accent icon`}
@@ -31,11 +31,11 @@ export default function InteriorPaintingPage() {
                 height={16}
               />
             </div>
-            <p className="text-sm font-medium text-gray-600">
+            <p className="theme-page-badge-text">
               {siteConfig.hero.badge}
               <Link
                 href="/estimate"
-                className="underline hover:no-underline hover:text-gray-800 transition ml-1"
+                className="theme-page-badge-link"
               >
                 {siteConfig.hero.badgeLinkText}
               </Link>
@@ -88,7 +88,7 @@ export default function InteriorPaintingPage() {
           </p>
         ))}
       </div>
-      <CarouselGallery bgcolor="#e8f2ec" images={imageSet2} />
+      <CarouselGallery bgcolor="var(--color-primary-soft)" images={imageSet2} />
       <div className="p-8 pl-6 lg:pl-20 lg:pr-20">
         <p className="pt-4 pb-4">
           Use this section for process details, material standards, scheduling expectations, and project communication.
@@ -97,7 +97,7 @@ export default function InteriorPaintingPage() {
           The page remains gallery-led and service-focused while all copy is now reusable placeholder content.
         </p>
       </div>
-      <ReviewsWidget title="Interior Painting Testimonials" className="bg-gray-50" />
+      <ReviewsWidget title="Interior Painting Testimonials" className="theme-section-muted" />
     </>
   );
 }

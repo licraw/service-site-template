@@ -34,12 +34,12 @@ export default function StickyReviewsWidget() {
 
   return (
     <aside className="fixed bottom-4 right-4 left-4 md:left-auto z-40">
-      <div className="mx-auto md:mx-0 max-w-md rounded-2xl border border-gray-200 bg-white/95 backdrop-blur shadow-xl px-4 py-3">
+      <div className="mx-auto md:mx-0 max-w-md rounded-2xl border border-theme-border bg-white/95 backdrop-blur shadow-xl px-4 py-3">
         <div className="flex justify-end">
           <button
             type="button"
             onClick={() => dismissWidget()}
-            className="text-gray-400 hover:text-gray-700 text-3xl font-semibold leading-none cursor-pointer"
+            className="text-theme-text-faint hover:text-theme-text-muted text-3xl font-semibold leading-none cursor-pointer"
             aria-label="Dismiss reviews widget"
           >
             ×
@@ -47,19 +47,19 @@ export default function StickyReviewsWidget() {
         </div>
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0">
-            <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide">
+            <p className="text-xs font-semibold text-theme-text-faint uppercase tracking-wide">
               Testimonials
             </p>
-            <p className="text-sm font-semibold text-gray-900 truncate">
+            <p className="text-sm font-semibold text-theme-heading truncate">
               {siteConfig.testimonials.summary}
             </p>
           </div>
         </div>
         <div className="mt-2 flex items-center gap-4 text-sm">
-          <Link href="/contact" className="text-green-700 font-semibold hover:underline">
+          <Link href="/contact" className="text-theme-primary font-semibold hover:underline">
             Contact us
           </Link>
-          <Link href="/estimate" className="text-gray-700 font-semibold hover:underline">
+          <Link href="/estimate" className="text-theme-text-muted font-semibold hover:underline">
             Get estimate
           </Link>
         </div>

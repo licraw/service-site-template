@@ -10,7 +10,7 @@ type PencilBannerProps = {
 
 export default function PencilBanner({ ctaAction }: PencilBannerProps) {
   return (
-    <div className="bg-green-700 text-white py-2 px-4 text-sm font-medium">
+    <div className="bg-theme-primary text-white py-2 px-4 text-sm font-medium">
       <div className="flex items-center justify-between w-full mx-auto px-2 lg:px-16">
         <div className="flex items-center gap-1">
           <span className="block sm:hidden">FREE QUOTE</span>
@@ -19,7 +19,7 @@ export default function PencilBanner({ ctaAction }: PencilBannerProps) {
           </span>
           <Link
             href={ctaAction}
-            className="underline hover:no-underline hover:text-blue-300 transition ml-1"
+            className="underline hover:no-underline hover:text-theme-surface-subtle transition ml-1"
           >
             HERE
           </Link>
@@ -27,7 +27,7 @@ export default function PencilBanner({ ctaAction }: PencilBannerProps) {
 
         <a
           href={`tel:${siteConfig.phoneHref}`}
-          className="flex items-center gap-1 hover:text-gray-300 transition"
+          className="flex items-center gap-1 hover:text-theme-surface-subtle transition"
         >
           <FiPhone />
           <span className="underline hover:no-underline">{siteConfig.phone}</span>

@@ -152,18 +152,18 @@ Message: ${formData.overview}`;
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-6 bg-white p-10 rounded-lg shadow-2xl max-w-4xl mx-auto border border-gray-200"
+      className="theme-form-shell max-w-4xl mx-auto"
     >
-      <h2 className="text-4xl font-bold text-center text-green-900">
+      <h2 className="theme-form-heading">
         {siteConfig.contact.heading}
       </h2>
-      <p className="text-center text-gray-700 mb-6">
+      <p className="theme-form-description">
         {siteConfig.contact.description}
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <input
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
           required
           type="text"
           name="name"
@@ -172,7 +172,7 @@ Message: ${formData.overview}`;
           onChange={handleChange}
         />
         <input
-          className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+          className="theme-form-input"
           required
           type="email"
           name="email"
@@ -183,7 +183,7 @@ Message: ${formData.overview}`;
       </div>
 
       <input
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+        className="theme-form-input"
         required
         type="tel"
         name="phone"
@@ -193,7 +193,7 @@ Message: ${formData.overview}`;
       />
 
       <input
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full mt-4"
+        className="theme-form-input mt-4"
         required
         type="text"
         name="zipCode"
@@ -203,7 +203,7 @@ Message: ${formData.overview}`;
       />
 
       <textarea
-        className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+        className="theme-form-input"
         required
         name="overview"
         placeholder="Your Message"
@@ -213,10 +213,10 @@ Message: ${formData.overview}`;
       />
 
       <div>
-        <label className="block text-gray-700">Upload up to 4 Photos (optional)</label>
+        <label className="theme-form-label">Upload up to 4 Photos (optional)</label>
         <input
           key={fileInputKey}
-          className="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-700"
+          className="theme-form-file-input"
           type="file"
           name="photos"
           accept="image/*"
@@ -227,13 +227,13 @@ Message: ${formData.overview}`;
 
       {!isInstagramAttribution && (
         <div className="flex flex-col">
-          <label htmlFor="howDidYouFindUs" className="text-gray-700 mb-2">
+          <label htmlFor="howDidYouFindUs" className="theme-form-label">
             How did you find us?
           </label>
           <select
             id="howDidYouFindUs"
             name="howDidYouFindUs"
-            className="p-4 border rounded-lg focus:ring-2 focus:ring-green-700 w-full"
+            className="theme-form-input"
             required
             value={formData.howDidYouFindUs}
             onChange={handleChange}
@@ -250,12 +250,12 @@ Message: ${formData.overview}`;
 
       <button
         type="submit"
-        className="w-full bg-green-700 text-white font-bold py-4 rounded-lg hover:bg-green-800 transition-all"
+        className="theme-primary-button w-full rounded-lg py-4 font-bold transition-all"
       >
         Send Message
       </button>
 
-      <p className="text-center text-gray-700 mt-4">{status}</p>
+      <p className="theme-form-status">{status}</p>
     </form>
   );
 }

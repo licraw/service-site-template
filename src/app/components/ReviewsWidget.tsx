@@ -21,26 +21,26 @@ export default function ReviewsWidget({
             {title}
           </h2>
         </div>
-        <p className="text-sm text-gray-600 mt-2">
+        <p className="text-sm text-theme-text-subtle mt-2">
           {siteConfig.testimonials.summary}
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
           {visibleReviews.map((review, index) => (
             <article
               key={`${review.author}-${index}`}
-              className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm"
+              className="rounded-xl border border-theme-border bg-theme-surface p-5 shadow-sm"
             >
-              <p className="text-sm text-gray-800 italic">
+              <p className="text-sm text-theme-text-muted italic">
                 &ldquo;
                 {review.text.length > 220
                   ? `${review.text.slice(0, 220)}...`
                   : review.text}
                 &rdquo;
               </p>
-              <p className="mt-3 text-sm font-semibold text-gray-900">
+              <p className="mt-3 text-sm font-semibold text-theme-heading">
                 {review.author}
               </p>
-              <p className="text-xs text-gray-500 mt-1">
+              <p className="text-xs text-theme-text-faint mt-1">
                 {Math.round(review.rating)} / 5
               </p>
             </article>

@@ -39,7 +39,7 @@ export default function Banner({
         </p>
         <a
           href={ctaLink}
-          className="inline-block bg-white hover:bg-gray-300 text-black font-semibold py-2.5 px-4 sm:py-3 sm:px-5 lg:py-4 lg:px-6 rounded-full text-sm lg:text-lg transition"
+          className="inline-block bg-theme-surface hover:bg-theme-surface-subtle text-theme-heading font-semibold py-2.5 px-4 sm:py-3 sm:px-5 lg:py-4 lg:px-6 rounded-full text-sm lg:text-lg transition"
         >
           {cta}
         </a>
