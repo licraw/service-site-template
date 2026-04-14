@@ -17,6 +17,8 @@ const Section = styled.section<PageSectionProps>`
   align-items: flex-start;
   gap: 24px;
   align-self: stretch;
+  max-width: 100vw;
+
 
   @media (min-width: 1024px) {
     padding: 80px;
